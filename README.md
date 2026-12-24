@@ -21,4 +21,4 @@ That course is internal, so its materials aren't here. This repository holds pub
 
 ## Contact
 
-[Website](https://bethgrahambio.com/) | [LinkedIn](https://www.linkedin.com/in/bethmgraham/)
+[Website](https://bmarieg.github.io/) | [LinkedIn](https://www.linkedin.com/in/bethmgraham/)
