@@ -1,30 +1,29 @@
-# Beth Graham
-## Bioinformatics Coding Portfolio
+# Beth Graham: Teaching and Coding Portfolio
 
-Welcome!
+I'm an educator, biologist, and illustrator who teaches researchers to code with AI agents. I design and lead a weekly course that covers coding and AI-assisted research for researchers at Meta, and I write its self-paced guides and hands-on Python labs.
 
-I am using this repository as a coding portfolio. It is a work in progress!
+That course is internal, so its materials aren't here. This repository holds public work that shows how I write code and explain it.
 
-### Python:
+**Tools I use:** Python, R, Git, Jupyter, Google Colab, LangChain, LLM APIs, and Claude Code
 
-- ["Search and Fetch from Entrez with Biopython"](https://github.com/bmarieg/Beth-Graham-Coding-Portfolio/blob/949dabb60c34dfda469bd6fc058f8b454cc93471/Search%20and%20fetch%20from%20Entrez%20with%20Biopython.ipynb):
+## Tutorial notebooks
 
-  Jupyter notebook demonstrating how to use Biopython to access Entrez databases
+| Notebook | What it teaches | Tools |
+|---|---|---|
+| [Search and fetch from Entrez with Biopython](Search%20and%20fetch%20from%20Entrez%20with%20Biopython.ipynb) | How to search NCBI's Entrez databases and retrieve protein records, one step at a time | Python, Biopython |
+| [Renaming Fasta sequences for easy-to-read phylogenetic trees](Renaming%20Fasta%20sequences%20for%20easy-to-read%20phylogenetic%20trees.ipynb) | How to replace accession numbers with gene and species names, ending in a reusable function | Python, Biopython, UniProt and Entrez APIs |
 
-- ["Rename Fasta Sequences for Easy-to-Read Phylogenetic Trees"](https://github.com/bmarieg/Beth-Graham-Coding-Portfolio/blob/949dabb60c34dfda469bd6fc058f8b454cc93471/Renaming%20Fasta%20sequences%20for%20easy-to-read%20phylogenetic%20trees.ipynb):
+## Technical writing
 
-  Jupyter notebook demonstrating a Python function I wrote that:
-    - Takes an input fasta file of protein sequences
-    - Uses the UniProtKB ID mapping service to retrieve the gene name for each protein sequence
-    - Uses the Entrez taxonomy database to retrieve the common name of the species of origin
-    - Renames each Fasta sequences with the gene name, species name, and UniprotKB ID
-    - Outputs a re-labeled Fasta file that can be used to generate easy-to-read multiple sequence alignments and phylogenetic trees
+- [How to install TensorFlow (with or without Docker)](https://bethgrahambio.medium.com/how-to-install-tensorflow-with-or-without-docker-96913f4d9f0b)
+- [Renting a virtual computer on AWS](https://bethgrahambio.medium.com/renting-a-virtual-computer-on-aws-6a187dcd661a)
+- [From linear regression to machine learning](https://bethgrahambio.medium.com/from-linear-regression-to-machine-learning-f660b445ff04)
+- [Using AI to help describe protein function](https://bethgrahambio.medium.com/using-ai-to-help-describe-protein-function-e1f9b028e834)
 
-### Coming soon:
-- Interpreting RNA-Seq Data
-- Using R
-- Using R Markdown
+## Illustration
 
-Thanks for visiting!
+- [Illustration styles](Beth%20Graham%20-%20Illustration%20Styles.ipynb): molecular biology figures, colored pencil, vector graphics, and art marker
 
-Beth
+## Contact
+
+[Website](https://bethgrahambio.com/) | [LinkedIn](https://www.linkedin.com/in/bethmgraham/)
