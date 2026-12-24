@@ -15,7 +15,6 @@ That course is internal, so its materials aren't here. This repository holds pub
 
 ## Technical writing
 
-- [How to install TensorFlow (with or without Docker)](https://bethgrahambio.medium.com/how-to-install-tensorflow-with-or-without-docker-96913f4d9f0b)
 - [Renting a virtual computer on AWS](https://bethgrahambio.medium.com/renting-a-virtual-computer-on-aws-6a187dcd661a)
 - [From linear regression to machine learning](https://bethgrahambio.medium.com/from-linear-regression-to-machine-learning-f660b445ff04)
 - [Using AI to help describe protein function](https://bethgrahambio.medium.com/using-ai-to-help-describe-protein-function-e1f9b028e834)
